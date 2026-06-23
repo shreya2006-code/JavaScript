@@ -1,0 +1,17 @@
+JAVASCRIPT EXECUTION CONTEXT
+--jo bhi file banai h usko js execute kaise karegi
+ 1)global EC(this-window object- hoga hi hoga) 2) functional EC 3)Eval EC
+
+2 phases
+ - Memory Creation Phase (jagha allocate hoti h)
+ -Execution Phase 
+
+1) Global Execution (sabse pehle this e andar allocate kiya jata h)
+2) Memory Phase (val1-undefined)(addNum ->definition)
+3) Execution phase (val1 <- 10) 
+(addNum- new executional context[new variable environment + execution thread])- again 1 and 2 occur for addNum(jitne bar function call hoga)
+
+
+---CALL STACKK---
+global execution at the bottom - function come, execute and go
+LIFO- last in first out

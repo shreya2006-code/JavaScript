@@ -18,3 +18,9 @@ console.log(stringNum);
 console.log(typeof stringNum);
 
 
+// ------OPERATIONS------------------
+let value=3
+let neg=-value
+console.log(neg);
+
+
