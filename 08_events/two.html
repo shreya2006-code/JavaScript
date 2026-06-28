@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Chai Aur Code</h1>
+    <button id="stop">STOP</button>
+</body>
+<script>
+    const sayShreya=function(){
+        console.log("Shreya"); 
+    }
+    const changeText=function(){
+        document.querySelector('h1').innerHTML="BEST JS SERIES"
+    }
+    
+    const changeMe=setTimeout(changeText,4000)
+
+    //clearTimeout(changeMe)
+    document.querySelector('#stop').addEventListener('click',function(){
+        clearTimeout(changeMe)
+        console.log("STOPPPPEDDD !")
+    })
+</script>
+</html>
